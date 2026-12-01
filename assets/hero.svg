@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Om Gond — Full-Stack Software Engineer, Agentic AI Builder, ML Researcher">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Om Gond — Distributed Systems Engineer, Applied ML Engineer, ML Researcher">
 <title>Om Gond</title>
 <defs>
   <radialGradient id="blobA" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.55"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
@@ -43,7 +43,7 @@
   <g class="fade d1">
     <rect x="80" y="74" width="246" height="32" rx="16" fill="#0f172a" stroke="#334155"/>
     <circle cx="100" cy="90" r="5" fill="#a3e635"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
-    <text x="114" y="95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#cbd5e1">open to SWE roles · 2026</text>
+    <text x="114" y="95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#cbd5e1">open to internships · 2027</text>
   </g>
   <g class="fade d2">
     <text x="78" y="138" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" fill="#94a3b8" font-weight="500">Hi, I'm <tspan class="wave" font-size="30">👋</tspan></text>
@@ -53,7 +53,7 @@
   <clipPath id="rc0"><rect x="78" y="250" height="40" width="0">
     <animate attributeName="width" values="0;440.8;440.8;0;0" keyTimes="0;0.0875;0.2125;0.25;1" dur="16.0s" repeatCount="indefinite" calcMode="linear"/>
   </rect></clipPath>
-  <text x="80" y="279" clip-path="url(#rc0)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="26" fill="url(#roleGrad)">Full-Stack Software Engineer</text>
+  <text x="80" y="279" clip-path="url(#rc0)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="26" fill="url(#roleGrad)">Distributed Systems Engineer</text>
   <rect y="256" width="3" height="30" fill="#22d3ee" opacity="0">
     <animate attributeName="x" values="80;518.8;518.8;80;80" keyTimes="0;0.0875;0.2125;0.25;1" dur="16.0s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.0875;0.2125;0.25;1" dur="16.0s" repeatCount="indefinite" calcMode="discrete"/>
@@ -61,7 +61,7 @@
   <clipPath id="rc1"><rect x="78" y="250" height="40" width="0">
     <animate attributeName="width" values="0;0;284.8;284.8;0;0" keyTimes="0;0.25;0.3375;0.4625;0.5;1" dur="16.0s" repeatCount="indefinite" calcMode="linear"/>
   </rect></clipPath>
-  <text x="80" y="279" clip-path="url(#rc1)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="26" fill="url(#roleGrad)">Agentic AI Builder</text>
+  <text x="80" y="279" clip-path="url(#rc1)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="26" fill="url(#roleGrad)">Applied ML Engineer</text>
   <rect y="256" width="3" height="30" fill="#22d3ee" opacity="0">
     <animate attributeName="x" values="80;80;362.8;362.8;80;80" keyTimes="0;0.25;0.3375;0.4625;0.5;1" dur="16.0s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.3375;0.4625;0.5;1" dur="16.0s" repeatCount="indefinite" calcMode="discrete"/>
@@ -77,14 +77,14 @@
   <clipPath id="rc3"><rect x="78" y="250" height="40" width="0">
     <animate attributeName="width" values="0;0;456.4;456.4;0" keyTimes="0;0.75;0.8375;0.9625;1.0" dur="16.0s" repeatCount="indefinite" calcMode="linear"/>
   </rect></clipPath>
-  <text x="80" y="279" clip-path="url(#rc3)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="26" fill="url(#roleGrad)">Medical-Imaging ML Researcher</text>
+  <text x="80" y="279" clip-path="url(#rc3)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="26" fill="url(#roleGrad)">Sole-Author ML Researcher</text>
   <rect y="256" width="3" height="30" fill="#22d3ee" opacity="0">
     <animate attributeName="x" values="80;80;534.4;534.4;80" keyTimes="0;0.75;0.8375;0.9625;1.0" dur="16.0s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.75;0.8375;0.9625;1.0" dur="16.0s" repeatCount="indefinite" calcMode="discrete"/>
   </rect></g>
   <g class="fade d4">
-    <text x="80" y="340" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#94a3b8">I build agents that plan, code &amp; verify — and backends that don't fall over.</text>
-    <text x="80" y="372" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#64748b">📍 Shegaon, Maharashtra  ·  🎓 B.E. Information Technology  ·  ☁️ AWS Academy</text>
+    <text x="80" y="340" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#94a3b8">I build systems that stay correct when things fail — and AI you can trust.</text>
+    <text x="80" y="372" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#64748b">📍 Shegaon, Maharashtra  ·  🎓 B.E. Information Technology  ·  🧠 AI/ML Intern @ Bio Spectronics</text>
   </g>
 </g>
 <rect x="1" y="1" width="1198" height="438" rx="23" fill="none" stroke="url(#frame)" stroke-width="2" stroke-dasharray="120 60" opacity="0.8">

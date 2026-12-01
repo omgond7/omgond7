@@ -23,11 +23,11 @@
     <clipPath id="tc2"><rect x="146" y="118" height="26" width="0"><animate attributeName="width" values="0;0;150;150;0" keyTimes="0;0.0961;0.1461;0.9556;1" dur="18.0s" repeatCount="indefinite"/></rect></clipPath>
     <text x="148" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#f8fafc" clip-path="url(#tc2)">cat ./focus.txt</text>
   </g>
-  <text x="28" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#cbd5e1" opacity="0"><tspan fill="#a78bfa">▸ </tspan>agentic AI — planning, tool use, human-in-the-loop, MCP
+  <text x="28" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#cbd5e1" opacity="0"><tspan fill="#a78bfa">▸ </tspan>distributed systems — sagas, outboxes, leases &amp; fencing tokens
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1656;0.1806;0.9556;1" dur="18.0s" repeatCount="indefinite"/></text>
-  <text x="28" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#cbd5e1" opacity="0"><tspan fill="#a78bfa">▸ </tspan>scalable backends — Next.js · Django · FastAPI · ASP.NET Core
+  <text x="28" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#cbd5e1" opacity="0"><tspan fill="#a78bfa">▸ </tspan>backends — Java · Spring Boot · Go · Kafka · PostgreSQL · C++
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1811;0.1961;0.9556;1" dur="18.0s" repeatCount="indefinite"/></text>
-  <text x="28" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#cbd5e1" opacity="0"><tspan fill="#a78bfa">▸ </tspan>medical-imaging ML — leakage-free chest X-ray AI + explainability
+  <text x="28" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#cbd5e1" opacity="0"><tspan fill="#a78bfa">▸ </tspan>applied ML — GLOCA-CXR chest X-ray AI @ Bio Spectronics
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1967;0.2117;0.9556;1" dur="18.0s" repeatCount="indefinite"/></text>
   <g>
     <text x="28" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#a3e635" opacity="0">➜ <tspan fill="#22d3ee">~/omgond</tspan>
@@ -35,7 +35,7 @@
     <clipPath id="tc6"><rect x="146" y="238" height="26" width="0"><animate attributeName="width" values="0;0;169;169;0" keyTimes="0;0.2122;0.2689;0.9556;1" dur="18.0s" repeatCount="indefinite"/></rect></clipPath>
     <text x="148" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#f8fafc" clip-path="url(#tc6)">ls ./achievements</text>
   </g>
-  <text x="28" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#fbbf24" opacity="0">uplifters_award.md   winner_of_the_week_x2.md   aws_cloud_foundations.md   aws_cloud_architecting.md
+  <text x="28" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#fbbf24" opacity="0">gloca_cxr_manuscript.md   aws_academy_x3.md   redhat_rh124_do180.md   uplifters_award.md
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2883;0.3033;0.9556;1" dur="18.0s" repeatCount="indefinite"/></text>
   <g>
     <text x="28" y="316" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#a3e635" opacity="0">➜ <tspan fill="#22d3ee">~/omgond</tspan>

@@ -1,5 +1,5 @@
 <a href="https://omgond-dev.vercel.app">
-  <img src="./assets/hero.svg" width="100%" alt="Om Gond — Full-Stack Software Engineer · Agentic AI Builder · ML Researcher"/>
+  <img src="./assets/hero.svg" width="100%" alt="Om Gond — Distributed Systems Engineer · Applied ML Engineer · ML Researcher"/>
 </a>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-<img src="./assets/terminal.svg" width="100%" alt="whoami — software engineer focused on agentic AI, scalable backends and medical-imaging ML"/>
+<img src="./assets/terminal.svg" width="100%" alt="whoami — software engineer focused on distributed systems and applied ML"/>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
@@ -20,47 +20,56 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/omgond7/careerforge"><img src="./assets/card-careerforge.svg" width="100%" alt="CareerForge AI"/></a></td>
-    <td width="50%"><a href="https://github.com/omgond7/GamingAgent"><img src="./assets/card-gamingagent.svg" width="100%" alt="GamingAgent"/></a></td>
+    <td width="50%"><a href="https://github.com/omgond7/PayFlow"><img src="./assets/card-payflow.svg" width="100%" alt="PayFlow — distributed payment engine"/></a></td>
+    <td width="50%"><a href="https://github.com/omgond7/AEGIS"><img src="./assets/card-aegis.svg" width="100%" alt="AEGIS — workflow and AI-agent orchestration engine"/></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/omgond7/omgond.dev"><img src="./assets/card-portfolio.svg" width="100%" alt="omgond.dev"/></a></td>
-    <td width="50%"><a href="https://github.com/omgond7/ASP.NET-projects"><img src="./assets/card-dotnet.svg" width="100%" alt="ASP.NET Lab"/></a></td>
+    <td width="50%"><a href="https://github.com/omgond7/unix-memfs"><img src="./assets/card-minifs.svg" width="100%" alt="MiniFS — persistent concurrent file system"/></a></td>
+    <td width="50%"><a href="https://omgond-dev.vercel.app/projects/gloca-cxr"><img src="./assets/card-gloca.svg" width="100%" alt="GLOCA-CXR — explainable chest X-ray AI"/></a></td>
   </tr>
 </table>
 
 <details>
-<summary><b>🧭 How GamingAgent thinks</b> — plan → approve → code → run → repair</summary>
+<summary><b>💸 How PayFlow moves money safely</b> — saga with compensation</summary>
 <br/>
 
 ```mermaid
 flowchart LR
-    A([💡 Game idea]) --> B[🧠 Planner<br/>Ollama · Qwen3]
-    B --> C{👤 Human review}
-    C -- revise --> B
-    C -- approve --> D[⌨️ Coder<br/>Groq · GPT-OSS]
-    D --> E[🛠️ Allow-listed file tools]
-    D --> F[🌐 Playwright run]
-    F -- errors --> D
-    D --> G([🎮 Playable game])
+    C([Client]) --> G[Gateway<br/>JWT · rate limit · idempotency]
+    G -->|gRPC| P[Payment<br/>saga orchestrator]
+    P -->|hold · debit · credit| A[(Account<br/>row-locked holds)]
+    P -->|post Σ = 0| L[(Ledger<br/>append-only)]
+    P & A & L -->|outbox, same txn| K{{Kafka}}
+    P -. failure .-> X[Compensate<br/>in reverse order]
 ```
 
 </details>
 
 <details>
-<summary><b>🏗️ How CareerForge scales</b> — async workers, cache, RBAC</summary>
+<summary><b>🛡️ How AEGIS survives crashed workers</b> — leases + fencing tokens</summary>
 <br/>
 
 ```mermaid
 flowchart LR
-    U[Next.js client] -->|JWT| API[API router]
-    API --> R[(Upstash Redis<br/>rate-limit · semantic cache)]
-    API --> P[(Postgres · Prisma)]
-    API --> Q[[QStash queue]]
-    Q --> W[Async workers]
-    W --> AI[Gemini / DeepSeek]
-    W --> P
+    S([Submit DAG]) --> V[Kahn validation]
+    V --> Q[(Postgres queue<br/>SKIP LOCKED)]
+    Q -->|claim + lease| W[Go worker]
+    W -->|heartbeat| Q
+    W -->|complete with lease id| Q
+    M[Monitor] -->|lease expired → requeue,<br/>bump fencing token| Q
+    Z[Zombie worker] -.->|stale lease → 409| Q
 ```
+
+</details>
+
+<details>
+<summary><b>🧪 More builds</b></summary>
+<br/>
+
+- [**CareerForge AI**](https://github.com/omgond7/careerforge) — ATS resumes, cover letters and mock interviews with async workers, semantic Redis cache and RBAC.
+- [**GamingAgent**](https://github.com/omgond7/GamingAgent) — plan → approve → code → run → repair agent that builds playable games.
+- [**omgond.dev**](https://github.com/omgond7/omgond.dev) — my portfolio, with an AI assistant that answers questions about my work.
+- [**ASP.NET Lab**](https://github.com/omgond7/ASP.NET-projects) — ASP.NET Core practice projects.
 
 </details>
 
@@ -70,15 +79,15 @@ flowchart LR
 
 <p align="center">
   <b>Languages</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=java,py,cpp,cs,js,ts&perline=6" alt="Java, Python, C++, C#, JavaScript, TypeScript"/>
+  <img src="https://skillicons.dev/icons?i=java,go,cpp,py,kotlin,ts,bash&perline=7" alt="Java, Go, C++, Python, Kotlin, TypeScript, Bash"/>
 </p>
 <p align="center">
-  <b>Frontend · Backend</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,nodejs,express,django,fastapi,dotnet&perline=9" alt="React, Next.js, Redux, Tailwind, Node.js, Express, Django, FastAPI, .NET"/>
+  <b>Backend · Distributed</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=spring,kafka,fastapi,django,nodejs,nextjs,react&perline=7" alt="Spring Boot, Kafka, FastAPI, Django, Node.js, Next.js, React"/>
 </p>
 <p align="center">
-  <b>Data · AI · Cloud</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma,pytorch,aws,vercel,docker,linux,git,postman&perline=12" alt="Postgres, MySQL, MongoDB, Redis, Prisma, PyTorch, AWS, Vercel, Docker, Linux, Git, Postman"/>
+  <b>Data · AI · Cloud · Ops</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,mysql,mongodb,pytorch,aws,docker,kubernetes,prometheus,grafana,linux,githubactions&perline=12" alt="Postgres, Redis, MySQL, MongoDB, PyTorch, AWS, Docker, Kubernetes, Prometheus, Grafana, Linux, GitHub Actions"/>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
@@ -104,16 +113,20 @@ flowchart LR
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🏅 Wins & certs
+## 💼 Now
+
+**AI/ML Engineer Intern @ Bio Spectronics** (Aug 2026 – present) — sole developer of **GLOCA-CXR**, an explainable chest X-ray AI: **0.850 macro AUROC** on 14 diseases, zero-shot **0.820 / 0.807** on CheXpert / MIMIC-CXR, written up as a **sole-author research manuscript**.
+
+## 🏅 Credentials & wins
 
 | | |
 |---|---|
-| 🏆 **Uplifters Award** — Sumago Infotech | 🥇 **Winner of the Week** × 2 |
-| ☁️ **AWS Academy** — Cloud Foundations | 🏛️ **AWS Academy** — Cloud Architecting |
+| 📄 **GLOCA-CXR** — sole-author research manuscript | ☁️ **AWS Academy Graduate** — [Cloud Foundations](https://www.credly.com/go/FMLRNb39) · [Architecting](https://www.credly.com/go/9u6zciDi) · [Developing](https://www.credly.com/go/W38FeUQ3) |
+| 🎩 **Red Hat Academy** — [RH124 System Administration I](https://www.credly.com/badges/70d50e3d-3455-4b93-905a-0aa2b8d9c2dc) · [DO180 OpenShift Administration I](https://www.credly.com/badges/c75f14bb-4580-44a9-a76f-c59ab2786087) | 🏆 **Uplifters Award** · 🥇 **Winner of the Week ×2** — Sumago Infotech training |
 
 ## 🗺️ Now leveling up
 
-`Advanced DSA` · `System Design` · `Distributed Systems` · `Microservices` · `Cloud Infrastructure` · `Design Patterns` · `Agentic AI`
+`Advanced DSA` · `System Design` · `Distributed Consensus` · `Kubernetes` · `RHCSA` · `ML Systems`
 
 <br/>
 
